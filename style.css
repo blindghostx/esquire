@@ -1,0 +1,20 @@
+:root{color-scheme:dark;--cream:#fff3cf;--gold:#ffd27a;--sea:#061f25;--line:#396065}
+*{box-sizing:border-box}body{margin:0;background:var(--sea);color:#d5e6df;font:1.08rem/1.65 system-ui,sans-serif}
+main,nav,footer{width:min(70rem,90%);margin:auto}a{color:var(--gold);text-underline-offset:.23em;overflow-wrap:anywhere}
+a:hover{color:white}a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:4px}
+nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.2rem;padding:1.2rem 0}
+nav a:first-child{margin-right:auto;font:700 1.9rem Georgia,serif;text-decoration:none}
+nav a{font-size:1rem;min-height:44px;display:inline-flex;align-items:center}
+header{background:linear-gradient(90deg,#061f25ed,#061f25a6 52%,#061f2512),url(lanternwood.png) center/cover;border-block:1px solid #d6b576}
+header>div{width:min(70rem,90%);margin:auto;padding:clamp(2.5rem,7vw,6rem) 0;text-shadow:0 2px 18px #052229}
+header p{max-width:32em;color:#fff}h1,h2,h3,summary{font-family:Georgia,serif;color:var(--cream);line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,5.3rem);margin:.24em 0;letter-spacing:-.035em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:1.35em 0 .65em}
+h3,summary{font-size:1.28rem}small{font-weight:750;color:var(--gold);letter-spacing:.15em;font-size:.81rem;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,6vw,5rem)}details{border-block-start:1px solid var(--line);padding:1.1rem 0}
+summary{cursor:pointer;line-height:1.45}details[open] summary{color:var(--gold)}
+.contact{padding:2rem;background:#10343a;border-left:4px solid var(--gold);margin:2.8rem 0}
+.contact h2{margin:0}.contact p{max-width:55ch}.contact a{font-weight:650}
+article{max-width:43rem;margin:2.8rem auto}article h2{font-size:1.65rem}
+footer{border-top:1px solid var(--line);font-size:.94rem;padding-block:2rem}
+@media(max-width:48rem){.grid{display:block}nav{gap:.85rem}header{background-image:linear-gradient(90deg,#061f25e0,#061f258e),url(lanternwood.png)}.contact{padding:1.25rem}}
